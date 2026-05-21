@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <div class="sidebar">
+    <h2>🎧 Music</h2>
+
+    <button id="allSongsBtn">All Songs</button>
+    <button id="likedSongsBtn">Liked ❤️</button>
+
+    <input type="file" id="fileInput" multiple accept="audio/*">
+  </div>
+
+  <div class="player">
+
+    <input id="searchInput" placeholder="Search songs..." />
+
+    <h3 id="songTitle">Song</h3>
+
+    <audio id="audioPlayer"></audio>
+
+    <input type="range" id="progressBar">
+
+    <div class="controls">
+      <button id="prevBtn">⏮️</button>
+      <button id="playPauseBtn">▶️</button>
+      <button id="nextBtn">⏭️</button>
+      <button id="shuffleBtn">🔀</button>
+      <button id="repeatBtn">🔁</button>
+      <button id="likeBtn">🤍</button>
+    </div>
+
+    <input type="range" id="volumeSlider" min="0" max="100">
+
+    <div id="searchResults"></div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

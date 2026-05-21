@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  background: #121212;
+  color: white;
+  font-family: Arial;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #000;
+  padding: 15px;
+}
+
+.sidebar button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+  background: #282828;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.player {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 10px;
+  border-radius: 50%;
+  border: none;
+  background: #282828;
+  color: white;
+}
+
+#searchResults div {
+  background: #282828;
+  padding: 8px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 8px;
+}
